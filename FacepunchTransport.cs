@@ -102,11 +102,6 @@ namespace Game.Scripts.Common.Network.FacepunchTransport
 			m_server.Initialize(this);
 		}
 
-		private void OnDestroy()
-		{
-			Shutdown();
-		}
-
 		#endregion
 
 		#region States & Actions
